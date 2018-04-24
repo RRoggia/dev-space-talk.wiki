@@ -18,3 +18,14 @@ Talk about effective java book in dev space
 * This allows the class to maintain strict control over what instances exist at any time. 
 * Instance control allow the usage of `==` instead of `equals()`.
 
+5. You can return an object of any subtype of your returning type
+* 
+* EnumSet example
+````java
+...
+if (universe.length <= 64)
+    return new RegularEnumSet<>(elementType, universe);
+else
+    return new JumboEnumSet<>(elementType, universe);
+...
+````
