@@ -19,7 +19,7 @@ Talk about effective java book in dev space
 * Instance control allow the usage of `==` instead of `equals()`.
 
 5. You can return an object of any subtype of your returning type
-* 
+* Because the static factory method determines a return type, any sub-class of this type can be returned.
 * EnumSet example
 ````java
 ...
