@@ -29,3 +29,11 @@ else
     return new JumboEnumSet<>(elementType, universe);
 ...
 ````
+
+### 2. Consider a Builder when faced with a constructor with many parameters
+1. Both constructors and static factory methods do not scale well with a large number of parameters.
+2. The telescoping constructor pattern, provides a constructor with only the required parameters, another with a single optional, and so on...
+* A lot of irrelevant code is generated.
+* This solution does not scale well.
+* The client code are hard to read.
+
