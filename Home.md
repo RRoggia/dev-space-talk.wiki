@@ -64,6 +64,7 @@ Nonstatic Member class
 * _static member class_ and _nonstatic member class_ differ on the `static` in their declaration.
 * Each instance of a _nonstatic member class_ is associated with an enclosing instance of its containing class.
 * you can obtain a reference to the enclosing instance using the `qualified this` construct.
+* Can be used to implement unrelated classes. e.g. check `ArrayList<>().iterator()` implementation.
 
 Static Member class vs Nonstatic Member class
 * if you declare a member class that does not require access to an enclosing instance, always put the _static_ modifier in its declaration
