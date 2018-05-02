@@ -83,6 +83,7 @@ Summary
 * If each instance of a _member class_ needs reference to the enclosing class use the _nonstatic member class_ otherwise make it _static_.
 * If the class belongs inside a method and you need to create an instance only in one location and no other preexisting type exists create an _anonymous class_. Otherwise, make it _local class_.
 
+### 42. Prefer lambdas to anonymous classes
 
 
 
