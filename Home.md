@@ -48,4 +48,24 @@ else
 * Avoid inconsistency and allows immutability.
 * Can be used with class hierarchies.
 
+# Strategies for improving readability
+
+* A _nested class_ is a class defined within another class. A nested class should exist only to serve its enclosing class.
+* There are four types of nested classes: _static member classes_, _non static member classes_, _anonymous classes_ and _local classes_.
+
+Static Member class
+* _static member class_ has access to all of the enclosing's class member.
+* it is static member of its enclosing class and obeys the same accessibility rules.
+* Useful only in conjunction with its outer class.
+
+Nonstatic Member class
+* _static member class_ and _nonstatic member class_ differ on the `static` in their declaration.
+* Each instance of a _nonstatic member class_ is associated with an enclosing instance of its containing class.
+* you can obtain a reference to the enclosing instance using the `qualified this` construct.
+
+Static Member class vs Nonstatic Member class
+* if you declare a member class that does not require access to an enclosing instance, always put the _static_ modifier in its declaration
+* Otherwise, you'll be adding an extra hidden reference to the enclosing class
+
+
 
