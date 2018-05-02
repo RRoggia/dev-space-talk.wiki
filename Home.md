@@ -77,6 +77,11 @@ Anonymous class
 * If their definition is big, it will harm the readability.
 * With the addition of lambas in java 8, prefer lambas rather than anonymous classes.
 
+Summary
+* If the nested class needs to be visible outside of a single method or it is too long to fit comfortably the inside a method, use a _member class_.
+* If each instance of a _member class_ needs reference to the enclosing class use the _nonstatic member class_ otherwise make it _static_.
+* If the class belongs inside a method and you need to create an instance only in one location and no other preexisting type exists create an _anonymous class_. Otherwise, make it _local class_.
+
 
 
 
