@@ -50,6 +50,7 @@ else
 
 # Strategies for improving readability
 
+### 24. Favor static member classes over non static
 * A _nested class_ is a class defined within another class. A nested class should exist only to serve its enclosing class.
 * There are four types of nested classes: _static member classes_, _non static member classes_, _anonymous classes_ and _local classes_.
 
