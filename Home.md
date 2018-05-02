@@ -33,7 +33,19 @@ else
 ### 2. Consider a Builder when faced with a constructor with many parameters
 1. Both constructors and static factory methods do not scale well with a large number of parameters.
 2. The telescoping constructor pattern, provides a constructor with only the required parameters, another with a single optional, and so on...
+* Allows immutability
 * A lot of irrelevant code is generated.
 * This solution does not scale well.
 * The client code are hard to read.
+* Clients may require others combinations of parameters different of the provided.
+
+3. The Java Bean pattern, you use a parameterless constructor method and uses the setters to create it.
+* Because its creation split across multiples calls it allows an inconsistent state partway its construction.
+* It also removes the possibility to make the class immutable, since it requires the setter methods.
+
+4. The builder pattern, the client code gets a builder object and uses it to determine the required parameters, once the parameters are chosen the object is created.
+* Client code is much easier to read.
+* Avoid inconsistency and allows immutability.
+* Can be used with class hierarchies.
+
 
