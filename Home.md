@@ -84,6 +84,17 @@ Summary
 * If the class belongs inside a method and you need to create an instance only in one location and no other preexisting type exists create an _anonymous class_. Otherwise, make it _local class_.
 
 ### 42. Prefer lambdas to anonymous classes
+* Historically, interfaces with a single abstract method were used as _function types_. 
+* Their instances, known as _function objects_, represents functions or actions and java primary way to create it was through _anonymous classes_.
+* An example of usage is with the strategy pattern.
+* The verbosity of anonymous classes made functional programming in java an unappealing prospect.
+* In Java 8, classes with a single abstract method are considered functional interfaces.
+* Lambdas are similar to anonymous classes, but far more concise.
+* Usage of _type inference_ to determine the parameters type and return value.
+* Lambdas lack names and documentation, if a computation isn't self-explanatory or exceeds few lines, don't put it in a lamba.
+
+
+
 
 
 
