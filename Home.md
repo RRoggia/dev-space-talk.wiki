@@ -56,7 +56,9 @@ else
 Static Member class
 * _static member class_ has access to all of the enclosing's class member.
 * it is static member of its enclosing class and obeys the same accessibility rules.
-* Useful only in conjunction with its outer class.
+* Only useful only in conjunction with its outer class.
+* It is a way of logically grouping classes that are only used in one place
+* It increases encapsulation
 
 Nonstatic Member class
 * _static member class_ and _nonstatic member class_ differ on the `static` in their declaration.
