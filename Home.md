@@ -70,5 +70,13 @@ Static Member class vs Nonstatic Member class
 * if you declare a member class that does not require access to an enclosing instance, always put the _static_ modifier in its declaration
 * Otherwise, you'll be adding an extra hidden reference to the enclosing class
 
+Anonymous class
+* It is not a member of its enclosing class.
+* It is instantiated and declared at point of use. Which means its more difficult to make it reusable.
+* Can have enclosing scope only if they are not in a static context.
+* If their definition is big, it will harm the readability.
+* With the addition of lambas in java 8, prefer lambas rather than anonymous classes.
+
+
 
 
