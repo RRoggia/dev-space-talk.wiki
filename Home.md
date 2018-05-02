@@ -93,6 +93,11 @@ Summary
 * Usage of _type inference_ to determine the parameters type and return value.
 * Lambdas lack names and documentation, if a computation isn't self-explanatory or exceeds few lines, don't put it in a lamba.
 
+### Item 43: Prefer method references to lambda
+* The primary advantage of lambas over anonymous classes is that they are more succinct.
+* Although there are cases where the lamba parameters don't add much to the expression. To remove such boilerplate, you can benefit of the method reference. 
+* As of Java 8, you can send method reference of static methods to achieve the same behavior of lambdas.
+* It usually results in a shorter and cleaner code.
 
 
 
