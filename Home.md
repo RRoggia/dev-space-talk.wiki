@@ -1,5 +1,7 @@
 # dev-space-talk
-Talk about effective java book in dev space
+Talk about effective java book in dev space.
+
+All the content here was extracted from the book Effective Java 3rd edition.
 
 # Strategies for creating objects
 
